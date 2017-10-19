@@ -5,10 +5,12 @@
 
 * Possion's equation
 * quadrilaterals with cut cells
+* high-order moments
 
 **[Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)** *A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation*
 
 * triangles
+* high-order moments
 
 **[Simmonds et al. 2016](https://www.eccomas2016.org/proceedings/pdf/8545.pdf)** *Implementation of a low-mach number modification for high-order finite-volume schemes for arbitrary hybrid unstructured meshes*
 
@@ -25,6 +27,9 @@
 
 * Cauchy–Kovalewski procedure
 * triangles
+
+**Barth and Frederickson 1990** *Higher Order Solution of the Euler Equations on Unstructured Grids Using
+Quadratic Reconstruction*
 
 ## Volume and face moments
 
