@@ -1,0 +1,22 @@
+* [Overview of discretisation](http://www.datumedge.co.uk/publications/high-order-transport.pdf)
+
+# Implementation plan
+
+1. Cell volume polynomial integration
+2. Face area polynomial integration
+3. Unweighted least squares pseudo-inverse
+4. Flux calculation using pseudo-inverse and face moments
+5. Introduce multipliers for weighted least-squares
+6. Stabilisation procedure for poor-quality meshes?
+
+Some cubicFit code reuse should be possible:
+* reuse stencil construction code from cubicFit (4×3 upwind-biased stencil on uniform rectangular mesh)
+* reuse stability constraints?
+
+## Test cases
+- solid body rotation in 2D on uniform and distorted meshes following [Leonard et al. 1996](https://doi.org/10.1175/1520-0493(1996)124<2588:CEUTSM>2.0.CO;2), [Chen et al. 2017](https://doi.org/10.1002/qj.3125)
+- horizontal flow above a mountain on a basic terrain-following mesh ([Schär et al. 2002](https://doi.org/10.1175/1520-0493(2002)130<2459:ANTFVC>2.0.CO;2), [Shaw et al. 2017](https://doi.org/10.1016/j.jcp.2017.04.061))
+
+Optionally
+- deformational flow on a spherical Earth following [Lauritzen et al. 2012](https://doi.org/10.5194/gmd-5-887-2012)
+- 3D solid body rotation ([Smolarkiewicz and Szmelter 2005](https://doi.org/10.1016/j.jcp.2004.12.021))
