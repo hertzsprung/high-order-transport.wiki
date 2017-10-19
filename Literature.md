@@ -4,11 +4,11 @@
 *A fourth-order Cartesian grid embedded boundary method for Poisson's equation* ([preprint](https://arxiv.org/abs/1411.4283))
 
 * Possion's equation
-* tried on quadrilaterals with cut cells
+* quadrilaterals with cut cells
 
 **[Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)** *A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation*
 
-* tried on triangles
+* triangles
 
 **[Simmonds et al. 2016](https://www.eccomas2016.org/proceedings/pdf/8545.pdf)** *Implementation of a low-mach number modification for high-order finite-volume schemes for arbitrary hybrid unstructured meshes*
 
@@ -20,6 +20,11 @@
 * WENO scheme
 * arbitrary polyhedra
 * rising bubble test
+
+**[Dumbser et al. 2007](https://doi.org/10.1016/j.jcp.2007.04.004) *Quadrature-free non-oscillatory finite volume schemes on unstructured meshes for nonlinear hyperbolic systems*
+
+* Cauchy–Kovalewski procedure
+* triangles
 
 ## Volume and face moments
 
