@@ -23,12 +23,3 @@ Optionally
 - deformational flow on a spherical Earth following [Lauritzen et al. 2012](https://doi.org/10.5194/gmd-5-887-2012)
 - 3D solid body rotation ([Smolarkiewicz and Szmelter 2005](https://doi.org/10.1016/j.jcp.2004.12.021))
 
-# Literature
-
-- Formulae for polytope volume and surface moments [Sheynin and Tuzikov 2001](https://doi.org/10.1109/ICIP.2001.958220)
-- A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation, [Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)
-- [voFoam](https://arxiv.org/abs/1305.3417) [physics.flu-dyn]
-  - Moment-of-Fluid method, ahn-shashkov2009, Geometric Algorithms for 3d Interface Reconstruction. In: Brewer, M. L., Marcum, D. (Eds.), Proceedings of the 16th International Meshing Roundtable. Springer Berlin Heidelberg,
-pp. 405–422.
-  - Patterned Interface Reconstruction, mosso2009, A smoothed two- and three-dimensional interface reconstruction
-method. Computing and Visualization in Science 12, 365–381.
