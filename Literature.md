@@ -1,5 +1,32 @@
-- Formulae for polytope volume and surface moments [Sheynin and Tuzikov 2001](https://doi.org/10.1109/ICIP.2001.958220)
-- A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation, [Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)
+## Existing high-order techniques
+
+**[Devendran et al. 2017](https://doi.org/10.2140/camcos.2017.12.51)**
+*A fourth-order Cartesian grid embedded boundary method for Poisson's equation* ([preprint](https://arxiv.org/abs/1411.4283))
+
+* Possion's equation
+* tried on quadrilaterals with cut cells
+
+**[Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)** *A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation*
+
+* tried on triangles
+
+**[Simmonds et al. 2016](https://www.eccomas2016.org/proceedings/pdf/8545.pdf)** *Implementation of a low-mach number modification for high-order finite-volume schemes for arbitrary hybrid unstructured meshes*
+
+* arbitrary polyhedra
+* Godunov type scheme
+
+**[Tsoutsanis and Drikakis 2016](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)** *Addressing the challenges of implementation of high-order finite-volume schemes for atmospheric dynamics on unstructured meshes*
+
+* WENO scheme
+* arbitrary polyhedra
+* rising bubble test
+
+## Volume and face moments
+
+**[Sheynin and Tuzikov 2001](https://doi.org/10.1109/ICIP.2001.958220)** *Formulae for polytope volume and surface moments*
+
+
+- , 
 - [voFoam](https://arxiv.org/abs/1305.3417) [physics.flu-dyn]
   - Moment-of-Fluid method, ahn-shashkov2009, Geometric Algorithms for 3d Interface Reconstruction. In: Brewer, M. L., Marcum, D. (Eds.), Proceedings of the 16th International Meshing Roundtable. Springer Berlin Heidelberg,
 pp. 405–422.
