@@ -9,6 +9,8 @@
 5. Introduce multipliers for weighted least-squares
 6. Stabilisation procedure for poor-quality meshes?
 
+Is there a library to help us with polynomial integration?
+
 Some cubicFit code reuse should be possible:
 * reuse stencil construction code from cubicFit (4×3 upwind-biased stencil on uniform rectangular mesh)
 * reuse stability constraints?
