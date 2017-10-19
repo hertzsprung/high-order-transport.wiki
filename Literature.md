@@ -21,7 +21,7 @@
 * arbitrary polyhedra
 * rising bubble test
 
-**[Dumbser et al. 2007](https://doi.org/10.1016/j.jcp.2007.04.004) *Quadrature-free non-oscillatory finite volume schemes on unstructured meshes for nonlinear hyperbolic systems*
+**[Dumbser et al. 2007](https://doi.org/10.1016/j.jcp.2007.04.004)** *Quadrature-free non-oscillatory finite volume schemes on unstructured meshes for nonlinear hyperbolic systems*
 
 * Cauchy–Kovalewski procedure
 * triangles
