@@ -2,14 +2,14 @@
 
 # Implementation plan
 
-1. Cell volume polynomial integration
-2. Face area polynomial integration
-3. Unweighted least squares pseudo-inverse
-4. Flux calculation using pseudo-inverse and face moments
-5. Introduce multipliers for weighted least-squares
-6. Stabilisation procedure for poor-quality meshes?
+1. Cell volume moment prototype (in python or C++ without OpenFOAM) -- 2 weeks
+2. Cell volume and face area moment calculator -- 1 week
+3. Unweighted least squares pseudo-inverse -- 3 days
+4. Flux calculation using pseudo-inverse and face moments -- 3 days
+5. Introduce multipliers for weighted least-squares -- 2 days
+6. Stabilisation procedure for poor-quality meshes? -- 2 weeks?
 
-Is there a library to help us with polynomial integration?
+Is there a library to help us with moment calculations?
 
 Some cubicFit code reuse should be possible:
 * reuse stencil construction code from cubicFit (4×3 upwind-biased stencil on uniform rectangular mesh)
