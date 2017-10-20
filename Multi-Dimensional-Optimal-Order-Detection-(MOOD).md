@@ -9,6 +9,10 @@
 * extension to very high-order polynomial reconstruction
 * extension to non-conformal unstructured meshes
 
+**[Diot et al. 2013](https://doi.org/10.1002/fld.3804)** *The Multidimensional Optimal Order Detection method in the three-dimensional case: very high-order finite volume method for hyperbolic systems*
+
+* arbitrary polyhedra
+
 **[Loubère et al. 2015](https://doi.org/10.4208/cicp.181113.140314a)** *A new family of high order unstructured MOOD and ADER finite volume schemes for multidimensional systems of hyperbolic conservation laws*
 
 * "The recently developed Multi-dimensional Optimal Order Detection (MOOD) concept has proposed
