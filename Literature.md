@@ -18,6 +18,7 @@
 * Godunov type scheme
 
 **[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)** *Addressing the challenges of implementation of high-order finite-volume schemes for atmospheric dynamics on unstructured meshes*
+<br />
 **[Tsoutsanis and Drikakis 2016b](https://doi.org/10.1166/jcsmd.2016.1104)** *A high-order finite-volume method for atmospheric flows on unstructured grids*
 
 * WENO scheme
