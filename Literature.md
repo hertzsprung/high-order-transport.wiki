@@ -1,3 +1,5 @@
+* There are lots of high-order finite volume methods that use compact stencils for tetrahedral meshes, but not for arbitrary polyhedra (presumably because it's no longer obvious where the Gauss points are positioned)
+
 ## Existing high-order techniques
 
 ### Arbitrary polyhedral meshes
@@ -15,6 +17,7 @@
 
 * arbitrary polyhedra
 * Godunov type scheme
+* non-compact
 
 **[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)** *Addressing the challenges of implementation of high-order finite-volume schemes for atmospheric dynamics on unstructured meshes*
 <br />
@@ -22,6 +25,7 @@
 
 * WENO scheme
 * arbitrary polyhedra
+* non-compact
 * rising bubble test
 
 **[Wolf and Azevedo 2007](https://doi.org/10.1002/fld.1469)** *High-order ENO and WENO schemes for unstructured grids*
@@ -29,6 +33,7 @@
 * WENO scheme
 * arbitrary polyhedra
 * Godunov type scheme
+* non-compact
 
 ### Triangular/tetrahedral meshes
 
@@ -85,4 +90,4 @@ method. Computing and Visualization in Science 12, 365–381.
 - how else has high-order finite volume been achieved?
 - who else has achieved it on arbitrary polyhedra?
 - to what domains have techniques been applied?
-- what are the pros and cons of compact/non-compact stencils?
+- what are pros and cons of compact/non-compact stencils?
