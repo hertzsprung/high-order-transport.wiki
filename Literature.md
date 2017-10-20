@@ -1,4 +1,5 @@
 * There are lots of high-order finite volume methods that use compact stencils for tetrahedral meshes, but not for arbitrary polyhedra (presumably because it's no longer obvious where the Gauss points are positioned)
+* There's a lot of ENO/WENO literature, but it's harder to do on multidimensional unstructured meshes ([Clain et al. 2011](https://doi.org/10.1016/j.jcp.2011.02.026))
 
 ## Existing high-order techniques
 
