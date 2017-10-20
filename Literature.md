@@ -50,7 +50,7 @@
 <br />
 **[Dumbser and Munz 2006](https://doi.org/10.1007/978-3-540-92779-2_33)** *Arbitrary high order finite volume schemes on unstructured meshes*
 
-* ADER overcomes computational efficiency barrier for RK schemes beyond 4th order
+* ADER (Arbitrary DERivative) overcomes computational efficiency barrier for RK schemes beyond 4th order
 * Cauchy–Kovalewski procedure
 * triangles
 
