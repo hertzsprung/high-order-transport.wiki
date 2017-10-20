@@ -4,14 +4,18 @@
 *A fourth-order Cartesian grid embedded boundary method for Poisson's equation* ([preprint](https://arxiv.org/abs/1411.4283))
 
 * quadrilaterals with cut cells
+* non-compact
 * should extend to arbitrary polyhedra
 * high-order moments
 * Possion's equation
 
 **[Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)** *A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation*
+<br />
+**[Van Alterna 1999](http://tetra.mech.ubc.ca/ANSLab/publications/VanAltena-thesis.pdf)** *High-order finite-volume discretisations for solving a modified advection–diffusion problem on unstructured triangular meshes*
 
-* triangles
+* triangles (but Van Alterna 1999 says it should generalise?)
 * high-order moments
+* non-compact
 * advection--diffusion
 
 **[Simmonds et al. 2016](https://www.eccomas2016.org/proceedings/pdf/8545.pdf)** *Implementation of a low-mach number modification for high-order finite-volume schemes for arbitrary hybrid unstructured meshes*
@@ -36,6 +40,14 @@
 Quadratic Reconstruction*
 <br />
 **Barth 1992** *Aspects of unstructured grids and finite-volume solvers for the Euler and Navier–Stokes equations*
+
+* non-compact
+
+**[Agarwal and Halt 1999](https://doi.org/10.1002/(SICI)1097-0363(19990915)31:1<121::AID-FLD959>3.0.CO;2-S)** *A compact high-order unstructured grids method for the solution of Euler equations*
+
+* compact
+* Gauss points
+* triangles
 
 ## Volume and face moments
 
