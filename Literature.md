@@ -41,8 +41,13 @@
 * non-compact
 * advection--diffusion
 
-**[Dumbser et al. 2007](https://doi.org/10.1016/j.jcp.2007.04.004)** *Quadrature-free non-oscillatory finite volume schemes on unstructured meshes for nonlinear hyperbolic systems*
 
+**[Dumbser et al. 2007](https://doi.org/10.1016/j.jcp.2007.04.004)** *Quadrature-free non-oscillatory finite volume schemes on unstructured meshes for nonlinear hyperbolic systems*
+**[Dumbser and Käser 2007](https://doi.org/10.1016/j.jcp.2006.06.043)** *Arbitrary high order non-oscillatory finite volume schemes on unstructured meshes for linear hyperbolic systems*
+**[Dumbser et al. 2006](https://doi.org/10.1007/3-540-31768-6_11)** *Arbitrary high order finite volume schemes for linear wave propagation*
+**[Dumbser and Munz 2006](https://doi.org/10.1007/978-3-540-92779-2_33)** *Arbitrary high order finite volume schemes on unstructured meshes*
+
+* ADER overcomes computational efficiency barrier for RK schemes beyond 4th order
 * Cauchy–Kovalewski procedure
 * triangles
 
