@@ -1,7 +1,7 @@
 * There are lots of high-order finite volume methods that use compact stencils for tetrahedral meshes, but not for arbitrary polyhedra (presumably because it's no longer obvious where the Gauss points are positioned)
 * There's a lot of ENO/WENO literature, but it's harder to do on multidimensional unstructured meshes ([Clain et al. 2011](https://doi.org/10.1016/j.jcp.2011.02.026))
 
-## Existing high-order techniques
+## Existing high-order finite volume techniques
 
 ### Arbitrary polyhedral meshes
 
@@ -75,7 +75,25 @@ Quadratic Reconstruction*
 
 **[Abgrall 1994](https://doi.org/10.1006/jcph.1994.1148)** *On essentially non-oscillatory schemes on unstructured meshes: analysis and implementation* (in UoR's off-site collection of dead trees)
 
-## Volume and face moment calcuations
+## Applications to atmospheric models and other geophysical models
+
+**[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)**, **[Tsoutsanis and Drikakis 2016b](https://doi.org/10.1166/jcsmd.2016.1104)** (see above)
+
+**[McCorquodale et al. 2015](https://doi.org/10.2140/camcos.2015.10.121)** *An adaptive multiblock high-order finite-volume method for solving the shallow-water equations on the sphere*
+
+**[Li et al. 2015](https://doi.org/10.1002/qj.2504)** *A high-order multi-moment constrained finite-volume global shallow-water model on the Yin-Yang grid*
+
+**[Katta et al. 2015](https://doi.org/10.1016/j.amc.2015.04.053)** *High-order finite volume shallow water model on the cubed-sphere: 1D reconstruction scheme*
+
+**[Katta et al. 2015b](https://doi.org/10.1175/MWR-D-13-00176.1)** *High-order finite-volume transport on the cubed sphere: comparison between 1D and 2D reconstruction schemes*
+
+**[Ullrich and Jablonowski 2012](https://doi.org/10.1016/j.jcp.2012.04.024)** *MCore: A non-hydrostatic atmospheric dynamical core utilizing high-order finite-volume methods*
+
+* cubed-sphere
+
+**[Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x)** *High order finite difference and finite volume methods for advection on the sphere**
+
+## Volume and face moment calculations
 
 **[Sheynin and Tuzikov 2001](https://doi.org/10.1109/ICIP.2001.958220)** *Formulae for polytope volume and surface moments*
 
