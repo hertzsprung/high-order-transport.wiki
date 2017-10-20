@@ -1,5 +1,7 @@
 ## Existing high-order techniques
 
+### Arbitrary polyhedral meshes
+
 **[Devendran et al. 2017](https://doi.org/10.2140/camcos.2017.12.51)**
 *A fourth-order Cartesian grid embedded boundary method for Poisson's equation* ([preprint](https://arxiv.org/abs/1411.4283))
 
@@ -8,15 +10,6 @@
 * should extend to arbitrary polyhedra
 * high-order moments
 * Possion's equation
-
-**[Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)** *A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation*
-<br />
-**[Van Alterna 1999](http://tetra.mech.ubc.ca/ANSLab/publications/VanAltena-thesis.pdf)** *High-order finite-volume discretisations for solving a modified advection–diffusion problem on unstructured triangular meshes*
-
-* triangles (but Van Alterna 1999 says it should generalise?)
-* high-order moments
-* non-compact
-* advection--diffusion
 
 **[Simmonds et al. 2016](https://www.eccomas2016.org/proceedings/pdf/8545.pdf)** *Implementation of a low-mach number modification for high-order finite-volume schemes for arbitrary hybrid unstructured meshes*
 
@@ -30,6 +23,17 @@
 * WENO scheme
 * arbitrary polyhedra
 * rising bubble test
+
+### Triangular/tetrahedral meshes
+
+**[Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)** *A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation*
+<br />
+**[Van Alterna 1999](http://tetra.mech.ubc.ca/ANSLab/publications/VanAltena-thesis.pdf)** *High-order finite-volume discretisations for solving a modified advection–diffusion problem on unstructured triangular meshes*
+
+* triangles (but Van Alterna 1999 says it should generalise?)
+* high-order moments
+* non-compact
+* advection--diffusion
 
 **[Dumbser et al. 2007](https://doi.org/10.1016/j.jcp.2007.04.004)** *Quadrature-free non-oscillatory finite volume schemes on unstructured meshes for nonlinear hyperbolic systems*
 
@@ -49,7 +53,7 @@ Quadratic Reconstruction*
 * Gauss points
 * triangles
 
-## Volume and face moments
+## Volume and face moment calcuations
 
 **[Sheynin and Tuzikov 2001](https://doi.org/10.1109/ICIP.2001.958220)** *Formulae for polytope volume and surface moments*
 
