@@ -24,6 +24,12 @@
 * arbitrary polyhedra
 * rising bubble test
 
+**[Wolf and Azevedo 2007](https://doi.org/10.1002/fld.1469)** *High-order ENO and WENO schemes for unstructured grids*
+
+* WENO scheme
+* arbitrary polyhedra
+* Godunov type scheme
+
 ### Triangular/tetrahedral meshes
 
 **[Ollivier-Gooch and Van Altena 2002](https://doi.org/10.1006/jcph.2002.7159)** *A high-order-accurate unstructured mesh finite-volume scheme for the advection–diffusion equation*
@@ -52,6 +58,8 @@ Quadratic Reconstruction*
 * compact
 * Gauss points
 * triangles
+
+**[Abgrall 1994](https://doi.org/10.1006/jcph.1994.1148)** *On essentially non-oscillatory schemes on unstructured meshes: analysis and implementation* (in UoR's off-site collection of dead trees)
 
 ## Volume and face moment calcuations
 
