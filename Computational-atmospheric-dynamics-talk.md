@@ -4,9 +4,15 @@
   * horizontal meshes: triangular icosahedra, hexagonal icosahedra, cubed sphere
   * vertical meshes: cut cell and slanted cell meshes have a mix of hexahedra, triangular prisms, pentagonal prisms
   * OLAM uses triangular icosahedra with cut cells
+* Terminology
+  * structured, unstructured, arbitrary/hybrid (sometimes also simply called 'unstructured')
+  * compact (Gauss points), non-compact
 * Existing literature
-  * Terminology: structured, unstructured, arbitrary/hybrid (with citations)
-* 
+  * Tsoutsanis and Drikakis 2016
+  * Devendran et al. 2017
+* cubicFit achieves only second-order convergence
+* but cubicFit uses a large non-compact stencil that should permit higher order convergence
 * Advection formulation
+  * order-of-accuracy analysis
 * 1D results
 * share any code? it's Python, not OpenFOAM
