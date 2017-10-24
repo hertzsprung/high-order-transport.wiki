@@ -8,6 +8,8 @@
   * structured, unstructured, arbitrary/hybrid (sometimes also simply called 'unstructured')
   * compact (Gauss points), non-compact
 * Existing literature
+  1. What studies have used high-order finite volume transport for atmospheric models?
+  2. What high-order finite volume transport schemes exist that are suitable for arbitrary polyhedral meshes?
   * Tsoutsanis and Drikakis 2016
   * Devendran et al. 2017
 * cubicFit achieves only second-order convergence
