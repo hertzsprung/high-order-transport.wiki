@@ -93,7 +93,7 @@ Quadratic Reconstruction*
 
 * cubed-sphere
 
-**[Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x)** *High order finite difference and finite volume methods for advection on the sphere**
+**[Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x)** *High order finite difference and finite volume methods for advection on the sphere*
 
 ## Volume and face moment calculations
 
