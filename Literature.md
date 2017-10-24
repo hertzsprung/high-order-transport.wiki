@@ -90,10 +90,16 @@ Quadratic Reconstruction*
 * cubed-sphere
 
 **[Ullrich and Jablonowski 2012](https://doi.org/10.1016/j.jcp.2012.04.024)** *MCore: A non-hydrostatic atmospheric dynamical core utilizing high-order finite-volume methods*
+**[Ullrich et al. 2010](https://doi.org/10.1016/j.jcp.2010.04.044)** *High-order finite-volume methods for the shallow-water equations on the sphere*
+**[Ullrich and Jablonowski 2012](https://doi.org/10.1175/MWR-D-10-05073.1)** *Operator-split Runge–Kutta–Rosenbrock methods for nonhydrostatic atmospheric models*
 
 * cubed-sphere
 
 **[Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x)** *High order finite difference and finite volume methods for advection on the sphere*
+
+* 3rd-order and 4th-order FV schemes on hexagonal icosahedra, but convergence wasn't verified afaict
+* non-compact stencils, exact solution (not least-squares)
+* requires Gauss points and quadratures, don't entirely understand the formulation yet
 
 ## Volume and face moment calculations
 
