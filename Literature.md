@@ -90,7 +90,9 @@ Quadratic Reconstruction*
 * cubed-sphere
 
 **[Ullrich and Jablonowski 2012](https://doi.org/10.1016/j.jcp.2012.04.024)** *MCore: A non-hydrostatic atmospheric dynamical core utilizing high-order finite-volume methods*
+<br />
 **[Ullrich et al. 2010](https://doi.org/10.1016/j.jcp.2010.04.044)** *High-order finite-volume methods for the shallow-water equations on the sphere*
+<br />
 **[Ullrich and Jablonowski 2012](https://doi.org/10.1175/MWR-D-10-05073.1)** *Operator-split Runge–Kutta–Rosenbrock methods for nonhydrostatic atmospheric models*
 
 * cubed-sphere
