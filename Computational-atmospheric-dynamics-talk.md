@@ -17,4 +17,5 @@
 * Advection formulation
   * order-of-accuracy analysis
 * 1D results
+  * 3/4-point stencils: `--uuu--uu--u--|--d-->`
 * share any code? it's Python, not OpenFOAM
