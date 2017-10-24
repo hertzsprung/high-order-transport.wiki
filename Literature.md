@@ -109,6 +109,5 @@ method. Computing and Visualization in Science 12, 365–381.
 ## Literature questions
 
 - how else has high-order finite volume been achieved?
-- who else has achieved it on arbitrary polyhedra?
-- to what domains have techniques been applied?
+- who else has achieved it on arbitrary polyhedra? :white_check_mark: 
 - what are pros and cons of compact/non-compact stencils?
