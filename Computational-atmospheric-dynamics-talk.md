@@ -2,7 +2,7 @@
 
 * Motivation
   * horizontal meshes: triangular icosahedra, hexagonal icosahedra, cubed sphere
-  * vertical meshes: cut cell and slanted cell meshes have a mix of hexahedra, triangular prisms, pentagonal prisms
+  * vertical meshes: cut cell and slanted cell meshes have a mix of hexahedra, triangular prisms, pentagonal prisms :white_check_mark: 
   * OLAM uses triangular icosahedra with cut cells :white_check_mark: 
 * Terminology
   * structured, unstructured, arbitrary/hybrid (sometimes also simply called 'unstructured')
