@@ -7,6 +7,7 @@
 
 **[Devendran et al. 2017](https://doi.org/10.2140/camcos.2017.12.51)**
 *A fourth-order Cartesian grid embedded boundary method for Poisson's equation* ([preprint](https://arxiv.org/abs/1411.4283))
+<br />
 **[Schwartz et al. 2015](10.2140/camcos.2015.10.83)** *High-accuracy embedded boundary grid generation using the divergence theorem*
 
 * quadrilaterals with cut cells
