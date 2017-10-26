@@ -3,6 +3,7 @@
 # Implementation plan
 
 1. Add mesh geometry information to cubicFit stencil -- 1 week
+2. Decompose polyhedra into tetrahedra for moment calculation -- 1 week
 2. Cell volume and face area moment calculator in OpenFOAM -- 1 week
 3. Unweighted least squares pseudo-inverse -- 3 days
 4. Flux calculation using pseudo-inverse and face moments -- 3 days
