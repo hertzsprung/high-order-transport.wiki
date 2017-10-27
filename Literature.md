@@ -99,6 +99,11 @@ Quadratic Reconstruction*
 
 * cubed-sphere
 
+**[Lashley 2002](http://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.394176)** *Automatic generation of accurate advection schemes on unstructured grids and their application to meteorological problems*
+
+* arbitrary polyhedra
+* never verified order of convergence
+
 **[Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x)** *High order finite difference and finite volume methods for advection on the sphere*
 
 * 3rd-order and 4th-order FV schemes on hexagonal icosahedra, but convergence wasn't verified afaict
