@@ -8,7 +8,7 @@ Extends `extendedUpwindCellToFaceStencilNew` and `MeshObject`.  Constructs a `CP
 
 **`CPCCellToFaceStencil::ctor(polyMesh)`**
 
-Extends `cellToFaceStencil`.  Uses `CPCCellToCellStencil`.
+Cell-point-cell connectivity, with a labelList for each face containing all cells connected to owner and neighbour cells.  Globally numbered.
 
 **`extendedUpwindCellToFaceStencilNew::ctor(cellToFaceStencil, pureUpwind, minOpposedness, linearCorr)`**
 
