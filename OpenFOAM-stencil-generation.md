@@ -1,0 +1,19 @@
+**`UpwindCorrFitScheme::correction(volField<Type>)`**
+
+Constructs an `extendedUpwindCellToFaceStencilNew` by calling `upwindCPCCellToFaceStencilNewObject::New()`
+
+**`upwindCPCCellToFaceStencilNewObject::ctor(fvMesh, pureUpwind, minOpposedness, linearCorr)`**
+
+Extends `extendedUpwindCellToFaceStencilNew` and `MeshObject`.  Constructs a `CPCCellToFaceStencil` and passes it to `extendedUpwindCellToFaceStencilNew::ctor`.
+
+**`extendedUpwindCellToFaceStencilNew::ctor(cellToFaceStencil, pureUpwind, minOpposedness, linearCorr)`**
+
+calls `transportStencils`
+
+**`extendedUpwindCellToFaceStencilNew::transportStencils(labelListList faceStencil, minOpposedness, labelListList ownStencil, neiStencil)`**
+
+Populates `labelListList ownStencil`, `neiStencil`.
+
+**`extendedCellToFaceStencil::collectData(mapDistribute, labelListList stencil, volField<Type>, List<List<Type>> stencilFld)`**
+
+Populates `List<List<Type>> stencilFld`.
