@@ -1,6 +1,6 @@
 **`UpwindCorrFitScheme::correction(volField<Type>)`**
 
-Constructs an `extendedUpwindCellToFaceStencilNew` by calling `upwindCPCCellToFaceStencilNewObject::New()`
+Constructs an `extendedUpwindCellToFaceStencilNew` by calling `upwindCPCCellToFaceStencilNewObject::New()`, then passes it to `UpwindCorrFitData`.
 
 **`upwindCPCCellToFaceStencilNewObject::ctor(fvMesh, pureUpwind, minOpposedness, linearCorr)`**
 
