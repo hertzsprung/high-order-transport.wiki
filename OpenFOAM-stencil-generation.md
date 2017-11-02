@@ -6,9 +6,13 @@ Constructs an `extendedUpwindCellToFaceStencilNew` by calling `upwindCPCCellToFa
 
 Extends `extendedUpwindCellToFaceStencilNew` and `MeshObject`.  Constructs a `CPCCellToFaceStencil` and passes it to `extendedUpwindCellToFaceStencilNew::ctor`.
 
+**`CPCCellToFaceStencil::ctor(polyMesh)`**
+
+Extends `cellToFaceStencil`.  Uses `CPCCellToCellStencil`.
+
 **`extendedUpwindCellToFaceStencilNew::ctor(cellToFaceStencil, pureUpwind, minOpposedness, linearCorr)`**
 
-calls `transportStencils`
+Calls `transportStencils()`.
 
 **`extendedUpwindCellToFaceStencilNew::transportStencils(labelListList faceStencil, minOpposedness, labelListList ownStencil, neiStencil)`**
 
