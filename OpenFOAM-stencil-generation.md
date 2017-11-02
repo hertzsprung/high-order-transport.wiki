@@ -12,7 +12,7 @@ Cell-point-cell connectivity, with a labelList for each face containing all cell
 
 **`extendedUpwindCellToFaceStencilNew::ctor(cellToFaceStencil, pureUpwind, minOpposedness, linearCorr)`**
 
-Calls `transportStencils()`.
+Calls `transportStencils()` to shift the centred stencil to be upwind biased.
 
 **`extendedUpwindCellToFaceStencilNew::transportStencils(labelListList faceStencil, minOpposedness, labelListList ownStencil, neiStencil)`**
 
