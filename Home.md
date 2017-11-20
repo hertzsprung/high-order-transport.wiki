@@ -21,6 +21,7 @@ Some cubicFit code reuse should be possible:
 - horizontal flow above a mountain on a basic terrain-following mesh ([Schär et al. 2002](https://doi.org/10.1175/1520-0493(2002)130<2459:ANTFVC>2.0.CO;2), [Shaw et al. 2017](https://doi.org/10.1016/j.jcp.2017.04.061))
 
 Optionally
+- deformational flow in 2D ([Lauritzen et al. 2012](https://doi.org/10.5194/gmd-5-887-2012); [Chen et al. 2017](https://doi.org/10.1002/qj.3125)) will need periodic BCs
 - deformational flow on a spherical Earth following [Lauritzen et al. 2012](https://doi.org/10.5194/gmd-5-887-2012), although special high-order geometry might be necessary on the sphere ([Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x))
 - 3D solid body rotation ([Smolarkiewicz and Szmelter 2005](https://doi.org/10.1016/j.jcp.2004.12.021))
 
