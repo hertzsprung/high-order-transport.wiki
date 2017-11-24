@@ -24,3 +24,7 @@ if they do not pass the detection process. These cells and their neighbors are c
 locally recomputed using polynomial reconstructions of a lower degree. Thus, after decrementing the
 polynomial degree and local recomputing of the solution, a new candidate solution is obtained. That
 solution is again tested for validity and the decrementing procedure re-applies, if necessary"
+
+**[Semplice and Loubère 2017](https://doi.org/10.1016/j.jcp.2017.10.031)** *Adaptive-Mesh-Refinement for hyperbolic systems of conservation laws based on a posteriori stabilized high order polynomial reconstructions*
+
+* identify 'troubled cells' using physical or numerical indicators
