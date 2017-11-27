@@ -6,7 +6,7 @@
 1. Decompose polyhedra into tetrahedra for moment calculation :white_check_mark: 
    * [`polyMeshTetDecomposition`](https://github.com/OpenFOAM/OpenFOAM-dev/tree/master/src/OpenFOAM/meshes/polyMesh/polyMeshTetDecomposition)
 2. Cell volume and face area moment calculator in OpenFOAM -- 1 week
-   * store cell/face moments in a `GeometricField<Moments>` where `Moments` is a subclass of `VectorSpace`
+   * store cell moments in `volScalarField`s and face moments in `surfaceScalarField`s
    * this way I can reuse the existing halo exchange function, `extendedCellToFaceStencil::collectData()`
 3. Unweighted least squares pseudo-inverse -- 3 days
 4. Flux calculation using pseudo-inverse and face moments -- 3 days
