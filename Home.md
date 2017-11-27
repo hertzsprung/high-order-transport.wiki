@@ -1,4 +1,5 @@
 * [Overview of discretisation](http://www.datumedge.co.uk/publications/high-order-transport.pdf)
+* [1D order of accuracy and cubicFit/highOrderFit matrix comparison](http://www.datumedge.co.uk/publications/matrix-comparison.pdf)
 
 # Implementation plan
 
