@@ -112,6 +112,8 @@ Quadratic Reconstruction*
 
 ## Volume and face moment calculations
 
+**[Tuzikov et al. 2003](https://doi.org/10.1016/S0031-3203(03)00127-4)** *Computation of volume and surface body moments*
+<br />
 **[Sheynin and Tuzikov 2001](https://doi.org/10.1109/ICIP.2001.958220)** *Formulae for polytope volume and surface moments*
 
 ## Miscellaneous
