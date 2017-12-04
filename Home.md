@@ -8,14 +8,15 @@
 3. Calculate least squares pseudo-inverse with multipliers :white_check_mark: 
 4. Calculate vertices of cell faces :white_check_mark: 
 5. `mapDistribute` stencil `cellVertices` across processors :white_check_mark: 
-6. Translate stencil with target face centre as coordinate origin
-7. Rotate stencil with `Sf` as `x` direction`
+6. Translate stencil with target face centre as coordinate origin :white_check_mark: 
+7. Rotate stencil with `Sf` as `x` direction
 8. Hard-code volume moments that are calculated by hand for each cell of a uniform mesh with 1×1×1 cells.  At this point I can perform convergence tests on uniform meshes.
 9. Generate collection of tetrahedra from `cellVertices`
 10. Calculate volume moments for tetrahedra
 11. Decompose target face into triangles
-12. Calculate surface moments for triangles
-13. Calculate weights using volume moments and surface moments
+12. Translate and rotate target face into local coordinates
+13. Calculate surface moments for triangles
+14. Calculate weights using volume moments and surface moments
 
 ## Test cases
 - solid body rotation in 2D on uniform and distorted meshes following [Leonard et al. 1996](https://doi.org/10.1175/1520-0493(1996)124<2588:CEUTSM>2.0.CO;2), [Chen et al. 2017](https://doi.org/10.1002/qj.3125)
