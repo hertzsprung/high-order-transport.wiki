@@ -7,7 +7,7 @@
 2. Calculate least squares pseudo-inverse without multipliers :white_check_mark: 
 3. Calculate least squares pseudo-inverse with multipliers :white_check_mark: 
 4. Calculate vertices of cell faces :white_check_mark: 
-5. `mapDistribute` stencil `cellVertices` across processors
+5. `mapDistribute` stencil `cellVertices` across processors :white_check_mark: 
 6. Translate stencil with target face centre as coordinate origin
 7. Rotate stencil with `Sf` as `x` direction`
 8. Hard-code volume moments that are calculated by hand for each cell of a uniform mesh with 1×1×1 cells.  At this point I can perform convergence tests on uniform meshes.
