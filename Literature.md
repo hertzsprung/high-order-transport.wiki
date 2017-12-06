@@ -3,6 +3,9 @@
 
 ## Existing high-order finite volume techniques
 
+**[Costa et al. 2017](https://doi.org/10.1016/j.jcp.2017.07.047)** *A sixth-order finite volume scheme for the steady-state incompressible Stokes equations on staggered unstructured meshes*
+* mentioned by Hans Johansen
+
 ### Arbitrary polyhedral meshes
 
 **[Devendran et al. 2017](https://doi.org/10.2140/camcos.2017.12.51)**
