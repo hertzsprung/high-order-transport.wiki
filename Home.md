@@ -9,7 +9,7 @@
 4. Calculate vertices of cell faces :white_check_mark: 
 5. `mapDistribute` stencil `cellVertices` across processors :white_check_mark: 
 6. Translate stencil with target face centre as coordinate origin :white_check_mark: 
-7. Rotate stencil with `Sf` as `x` direction
+7. Rotate stencil with `Sf` as `x` direction :white_check_mark: 
 8. Hard-code volume moments that are calculated by hand for each cell of a uniform mesh with 1×1×1 cells.  At this point I can perform convergence tests on uniform meshes.
 9. Generate collection of tetrahedra from `cellVertices`
 10. Calculate volume moments for tetrahedra
