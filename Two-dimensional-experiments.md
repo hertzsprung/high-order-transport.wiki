@@ -1,4 +1,4 @@
-The results are somewhat sensitive to the choice of multipliers ('multipliers' are the weights in the weighted least squares fit).
+The results are somewhat sensitive to the choice of multipliers ('multipliers' are the weights in the weighted least squares fit).  Note that the cubicFit multipliers are calculated automatically (they are usually upwind=1024, downwind=1024, peripherals=1).  I have previously found similar sensitivity to multiplier values in cubicFit.
 
 **upwind=1024, downwind=1024, peripherals=1**
 
