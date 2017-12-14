@@ -33,3 +33,8 @@ The results are somewhat sensitive to the choice of multipliers ('multipliers' a
 
 [[https://github.com/hertzsprung/high-order-transport/blob/master/interim-results/2d-cosBell-upwind4-downwind4.png]]
 
+## Gaussians
+
+[[https://github.com/hertzsprung/high-order-transport/blob/master/interim-results/2d-gaussians-comparison.png]]
+
+Convergence is still 2nd order for highOrderFit. Absolute errors are slightly worse using highOrderFit with u=1024,d=1024 multipliers compared to cubicFit.
