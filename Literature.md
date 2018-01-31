@@ -120,6 +120,10 @@ Quadratic Reconstruction*
 **[Sheynin and Tuzikov 2001](https://doi.org/10.1109/ICIP.2001.958220)** *Formulae for polytope volume and surface moments*
 
 ## Miscellaneous
+
+**[Mengaldo et al. 2018](https://doi.org/10.1016/j.jcp.2017.12.019)** *Spatial eigensolution analysis of energy-stable flux reconstruction schemes and influence of the numerical flux on accuracy and robustness*
+<br />
+
 - [voFoam](https://arxiv.org/abs/1305.3417) [physics.flu-dyn]
   - Moment-of-Fluid method, ahn-shashkov2009, Geometric Algorithms for 3d Interface Reconstruction. In: Brewer, M. L., Marcum, D. (Eds.), Proceedings of the 16th International Meshing Roundtable. Springer Berlin Heidelberg,
 pp. 405–422.
