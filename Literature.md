@@ -15,6 +15,8 @@
 
 **[McCorquodale et al. 2015](https://doi.org/10.2140/camcos.2015.10.121)** *An adaptive multiblock high-order finite-volume method for solving the shallow-water equations on the sphere*
 
+* **fourth-order avoids second-order artifacts at cubed-sphere panel boundaries**
+
 **[Li et al. 2015](https://doi.org/10.1002/qj.2504)** *A high-order multi-moment constrained finite-volume global shallow-water model on the Yin-Yang grid*
 
 **[Katta et al. 2015a](https://doi.org/10.1016/j.amc.2015.04.053)** *High-order finite volume shallow water model on the cubed-sphere: 1D reconstruction scheme*
@@ -22,6 +24,10 @@
 **[Katta et al. 2015b](https://doi.org/10.1175/MWR-D-13-00176.1)** *High-order finite-volume transport on the cubed sphere: comparison between 1D and 2D reconstruction schemes*
 
 * cubed-sphere
+
+**[Ullrich 2014](https://doi.org/10.1002/qj.2226)** *Understanding the treatment of waves in atmospheric models. Part 1: The shortest resolved waves of the 1D linearized shallow-water equations*
+
+* **fourth-order doubles the effective resolution compared to second-order**
 
 **[Ullrich and Jablonowski 2012](https://doi.org/10.1016/j.jcp.2012.04.024)** *MCore: A non-hydrostatic atmospheric dynamical core utilizing high-order finite-volume methods*
 
