@@ -9,8 +9,12 @@
   - what are their computational characteristics?
   - what tests were performed?
 
-**MPDATA** Waruszewski et al. 2018
-- ullrich
+### Lax-Wendroff
+* Cauchy-Kowalevski procedure
+
+### Godunov methods
+* Riemann solvers
+
 
 ## Review classes of high-order schemes that haven't been tried in atmospheric models
   - do any obtain higher-order convergence with less smooth fields?
