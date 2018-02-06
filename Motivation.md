@@ -1,6 +1,6 @@
 ## What is the motivation for high-order transport schemes?
   - it's more efficient than increasing mesh resolution? (citations needed, controversial)
-  - what happens to convergence for less smooth fields: [Holdaway et al. 2008](https://doi.org/10.1002/fld.1644) explore the underlying theory of this
+  - convergence is worse for less smooth fields: [Holdaway et al. 2008](https://doi.org/10.1002/fld.1644) explore the underlying theory of this
 
 ## Review (classes of) high-order schemes already tried in atmospheric models
   - what was the motivation for their particular formulation?
@@ -13,5 +13,6 @@
 - ullrich
 
 ## Review classes of high-order schemes that haven't been tried in atmospheric models
+  - do any obtain higher-order convergence with less smooth fields?
 
 * WENO
