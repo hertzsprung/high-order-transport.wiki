@@ -5,6 +5,10 @@
 
 **[Costa et al. 2017](https://doi.org/10.1016/j.jcp.2017.07.047)** *A sixth-order finite volume scheme for the steady-state incompressible Stokes equations on staggered unstructured meshes*
 * mentioned by Hans Johansen
+* high-order finite volume compressible Euler/N--S in 2D/3D [38,33,28,12]
+* "compact stencils are very complicated for unstructured meshes"
+* high-order unstructured FV has been done with mesh-free moving least squares [37,44]
+* Costa et al. 2017 based on previous work on convection-diffusion [9,6]
 
 ### Arbitrary polyhedral meshes
 
