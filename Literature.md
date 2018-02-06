@@ -4,11 +4,12 @@
 ## Existing high-order finite volume techniques
 
 **[Costa et al. 2017](https://doi.org/10.1016/j.jcp.2017.07.047)** *A sixth-order finite volume scheme for the steady-state incompressible Stokes equations on staggered unstructured meshes*
+**[Clain et al. 2013](https://doi.org/10.1016/j.cma.2013.08.003/)** *A sixth-order finite volume method for multidomain convection–diffusion problem with discontinuous coefficients*
+
 * mentioned by Hans Johansen
 * high-order finite volume compressible Euler/N--S in 2D/3D [38,33,28,12]
 * "compact stencils are very complicated for unstructured meshes"
 * high-order unstructured FV has been done with mesh-free moving least squares [37,44]
-* Costa et al. 2017 based on previous work on convection-diffusion [9,6]
 
 ### Arbitrary polyhedral meshes
 
@@ -75,6 +76,7 @@ Quadratic Reconstruction*
 **Barth 1992** *Aspects of unstructured grids and finite-volume solvers for the Euler and Navier–Stokes equations*
 
 * non-compact
+* k-exact polynomial reconstruction
 
 **[Agarwal and Halt 1999](https://doi.org/10.1002/(SICI)1097-0363(19990915)31:1<121::AID-FLD959>3.0.CO;2-S)** *A compact high-order unstructured grids method for the solution of Euler equations*
 
