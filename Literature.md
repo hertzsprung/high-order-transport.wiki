@@ -88,8 +88,10 @@ Quadratic Reconstruction*
 
 **[Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)** *MPDATA: Third-order accuracy for variable flows*
 
-* calculates discrete, error-compensating velocity field
-* Cauchy-Kowalevski procedure
+* Lax-Wendroff with Cauchy-Kowalevski procedure, calculates error-compensating velocity field, only needs single time stage
+* RHS forcings can be roughly and make high-order convergence unattainable
+* even if high-order convergence is unattainable, high-order schemes can still reduce dispersion and diffusion errors
+* high-order can be more cost effective than finer mesh spacing
 
 **[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)**, **[Tsoutsanis and Drikakis 2016b](https://doi.org/10.1166/jcsmd.2016.1104)** (see above)
 
