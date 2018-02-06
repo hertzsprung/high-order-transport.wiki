@@ -113,6 +113,8 @@ Quadratic Reconstruction*
 * arbitrary polyhedra
 * never verified order of convergence
 
+**[Prather 1986](https://doi.org/10.1029/JD091iD06p06671)** *Numerical advection by conservation of second-order moments*
+
 ## Volume and face moment calculations
 
 **[Tuzikov et al. 2003](https://doi.org/10.1016/S0031-3203(03)00127-4)** *Computation of volume and surface body moments*
