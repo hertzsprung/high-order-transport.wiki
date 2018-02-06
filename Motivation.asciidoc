@@ -11,4 +11,4 @@
 - MPDATA
 - ullrich
 
-## review classes of high-order schemes that haven't been tried in atmospheric models
+## Review classes of high-order schemes that haven't been tried in atmospheric models
