@@ -4,6 +4,7 @@
 ## Existing high-order finite volume techniques
 
 **[Costa et al. 2017](https://doi.org/10.1016/j.jcp.2017.07.047)** *A sixth-order finite volume scheme for the steady-state incompressible Stokes equations on staggered unstructured meshes*
+<br/>
 **[Clain et al. 2013](https://doi.org/10.1016/j.cma.2013.08.003/)** *A sixth-order finite volume method for multidomain convection–diffusion problem with discontinuous coefficients*
 
 * mentioned by Hans Johansen
