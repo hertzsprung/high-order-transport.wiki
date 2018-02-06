@@ -1,6 +1,56 @@
 * There are lots of high-order finite volume methods that use compact stencils for tetrahedral meshes, but not for arbitrary polyhedra (presumably because it's no longer obvious where the Gauss points are positioned)
 * There's a lot of ENO/WENO literature, but it's harder to do on multidimensional unstructured meshes ([Clain et al. 2011](https://doi.org/10.1016/j.jcp.2011.02.026))
 
+## Applications to atmospheric models and other geophysical models
+
+**[Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)** *MPDATA: Third-order accuracy for variable flows*
+
+* Lax-Wendroff with Cauchy-Kowalevski procedure, calculates error-compensating velocity field, only needs single time stage
+* only requires two passes (initial and correction), no iterative corrections
+* RHS forcings can be roughly and make high-order convergence unattainable
+* **even if high-order convergence is unattainable, high-order schemes can still reduce dispersion and diffusion errors**
+* **high-order can be more cost effective than finer mesh spacing**
+
+**[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)**, **[Tsoutsanis and Drikakis 2016b](https://doi.org/10.1166/jcsmd.2016.1104)** (see above)
+
+**[McCorquodale et al. 2015](https://doi.org/10.2140/camcos.2015.10.121)** *An adaptive multiblock high-order finite-volume method for solving the shallow-water equations on the sphere*
+
+**[Li et al. 2015](https://doi.org/10.1002/qj.2504)** *A high-order multi-moment constrained finite-volume global shallow-water model on the Yin-Yang grid*
+
+**[Katta et al. 2015a](https://doi.org/10.1016/j.amc.2015.04.053)** *High-order finite volume shallow water model on the cubed-sphere: 1D reconstruction scheme*
+
+**[Katta et al. 2015b](https://doi.org/10.1175/MWR-D-13-00176.1)** *High-order finite-volume transport on the cubed sphere: comparison between 1D and 2D reconstruction schemes*
+
+* cubed-sphere
+
+**[Ullrich and Jablonowski 2012](https://doi.org/10.1016/j.jcp.2012.04.024)** *MCore: A non-hydrostatic atmospheric dynamical core utilizing high-order finite-volume methods*
+
+* cubed-sphere
+* use 4th-order method to **"accurately capture the correct dispersive behavior of low-to mid-frequency horizontal waves"** ... "we do not generally expect to obtain fourth-order convergence except in very idealized circumstances"
+
+**[Ullrich and Jablonowski 2012](https://doi.org/10.1175/MWR-D-10-05073.1)** *Operator-split Runge–Kutta–Rosenbrock methods for nonhydrostatic atmospheric models*
+
+* mostly about timestepping
+
+**[Ullrich et al. 2010](https://doi.org/10.1016/j.jcp.2010.04.044)** *High-order finite-volume methods for the shallow-water equations on the sphere*
+
+* based on MUSCL techniques
+* approximate Riemann solver, AUSM+
+* cubed-sphere
+
+**[Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x)** *High order finite difference and finite volume methods for advection on the sphere*
+
+* 3rd-order and 4th-order FV schemes on hexagonal icosahedra, but convergence wasn't verified afaict
+* non-compact stencils, exact solution (not least-squares)
+* requires Gauss points and quadratures, don't entirely understand the formulation yet
+
+**[Lashley 2002](http://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.394176)** *Automatic generation of accurate advection schemes on unstructured grids and their application to meteorological problems*
+
+* arbitrary polyhedra
+* never verified order of convergence
+
+**[Prather 1986](https://doi.org/10.1029/JD091iD06p06671)** *Numerical advection by conservation of second-order moments*
+
 ## Existing high-order finite volume techniques
 
 **[Costa et al. 2017](https://doi.org/10.1016/j.jcp.2017.07.047)** *A sixth-order finite volume scheme for the steady-state incompressible Stokes equations on staggered unstructured meshes*
@@ -87,56 +137,6 @@ Quadratic Reconstruction*
 * triangles
 
 **[Abgrall 1994](https://doi.org/10.1006/jcph.1994.1148)** *On essentially non-oscillatory schemes on unstructured meshes: analysis and implementation* (in UoR's off-site collection of dead trees)
-
-## Applications to atmospheric models and other geophysical models
-
-**[Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)** *MPDATA: Third-order accuracy for variable flows*
-
-* Lax-Wendroff with Cauchy-Kowalevski procedure, calculates error-compensating velocity field, only needs single time stage
-* only requires two passes (initial and correction), no iterative corrections
-* RHS forcings can be roughly and make high-order convergence unattainable
-* **even if high-order convergence is unattainable, high-order schemes can still reduce dispersion and diffusion errors**
-* **high-order can be more cost effective than finer mesh spacing**
-
-**[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)**, **[Tsoutsanis and Drikakis 2016b](https://doi.org/10.1166/jcsmd.2016.1104)** (see above)
-
-**[McCorquodale et al. 2015](https://doi.org/10.2140/camcos.2015.10.121)** *An adaptive multiblock high-order finite-volume method for solving the shallow-water equations on the sphere*
-
-**[Li et al. 2015](https://doi.org/10.1002/qj.2504)** *A high-order multi-moment constrained finite-volume global shallow-water model on the Yin-Yang grid*
-
-**[Katta et al. 2015a](https://doi.org/10.1016/j.amc.2015.04.053)** *High-order finite volume shallow water model on the cubed-sphere: 1D reconstruction scheme*
-
-**[Katta et al. 2015b](https://doi.org/10.1175/MWR-D-13-00176.1)** *High-order finite-volume transport on the cubed sphere: comparison between 1D and 2D reconstruction schemes*
-
-* cubed-sphere
-
-**[Ullrich and Jablonowski 2012](https://doi.org/10.1016/j.jcp.2012.04.024)** *MCore: A non-hydrostatic atmospheric dynamical core utilizing high-order finite-volume methods*
-
-* cubed-sphere
-* use 4th-order method to **"accurately capture the correct dispersive behavior of low-to mid-frequency horizontal waves"** ... "we do not generally expect to obtain fourth-order convergence except in very idealized circumstances"
-
-**[Ullrich and Jablonowski 2012](https://doi.org/10.1175/MWR-D-10-05073.1)** *Operator-split Runge–Kutta–Rosenbrock methods for nonhydrostatic atmospheric models*
-
-* mostly about timestepping
-
-**[Ullrich et al. 2010](https://doi.org/10.1016/j.jcp.2010.04.044)** *High-order finite-volume methods for the shallow-water equations on the sphere*
-
-* based on MUSCL techniques
-* approximate Riemann solver, AUSM+
-* cubed-sphere
-
-**[Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x)** *High order finite difference and finite volume methods for advection on the sphere*
-
-* 3rd-order and 4th-order FV schemes on hexagonal icosahedra, but convergence wasn't verified afaict
-* non-compact stencils, exact solution (not least-squares)
-* requires Gauss points and quadratures, don't entirely understand the formulation yet
-
-**[Lashley 2002](http://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.394176)** *Automatic generation of accurate advection schemes on unstructured grids and their application to meteorological problems*
-
-* arbitrary polyhedra
-* never verified order of convergence
-
-**[Prather 1986](https://doi.org/10.1029/JD091iD06p06671)** *Numerical advection by conservation of second-order moments*
 
 ## Volume and face moment calculations
 
