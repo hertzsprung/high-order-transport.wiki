@@ -1,0 +1,13 @@
+## What is the motivation for high-order transport schemes?
+  - it's more efficient than increasing mesh resolution? (citations needed, controversial)
+  - draw upon motivation from existing high-order transport papers
+  - what happens to accuracy and convergence for less smooth fields?
+## Review (classes of) high-order schemes already tried in atmospheric models
+  - are they designed for particular types of mesh?
+  - how do they behave in the presence of mesh distortions?
+  - what are their computational characteristics?
+
+- MPDATA
+- ullrich
+
+## review classes of high-order schemes that haven't been tried in atmospheric models
