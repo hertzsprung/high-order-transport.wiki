@@ -1,6 +1,9 @@
 ## What is the motivation for high-order transport schemes?
-  - it's more efficient than increasing mesh resolution? (citations needed, controversial)
-  - convergence is worse for less smooth fields: [Holdaway et al. 2008](https://doi.org/10.1002/fld.1644) explore the underlying theory of this
+  - it's more efficient than increasing mesh resolution ([Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005), more citations needed, controversial)
+
+What are the disadvantages of high-order?
+ - high-order convergence relies on sufficient smoothness ([Holdaway et al. 2008](https://doi.org/10.1002/fld.1644))
+ - spurious oscillations? (e.g. think: cubic polynomials can be more oscillatory than linear or quadratic)
 
 ## Review (classes of) high-order schemes already tried in atmospheric models
   - what was the motivation for their particular formulation?
