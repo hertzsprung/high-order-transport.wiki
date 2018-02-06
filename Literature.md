@@ -82,6 +82,11 @@ Quadratic Reconstruction*
 
 ## Applications to atmospheric models and other geophysical models
 
+**[Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)** *MPDATA: Third-order accuracy for variable flows*
+
+* calculates discrete, error-compensating velocity field
+* Cauchy-Kowalevski procedure
+
 **[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)**, **[Tsoutsanis and Drikakis 2016b](https://doi.org/10.1166/jcsmd.2016.1104)** (see above)
 
 **[McCorquodale et al. 2015](https://doi.org/10.2140/camcos.2015.10.121)** *An adaptive multiblock high-order finite-volume method for solving the shallow-water equations on the sphere*
