@@ -16,6 +16,7 @@
 **[McCorquodale et al. 2015](https://doi.org/10.2140/camcos.2015.10.121)** *An adaptive multiblock high-order finite-volume method for solving the shallow-water equations on the sphere*
 
 * **fourth-order avoids second-order artifacts at cubed-sphere panel boundaries**
+* mesh discontinuity (such as in AMR) loses one order of convergence -- is this necessarily always true?
 
 **[Li et al. 2015](https://doi.org/10.1002/qj.2504)** *A high-order multi-moment constrained finite-volume global shallow-water model on the Yin-Yang grid*
 
