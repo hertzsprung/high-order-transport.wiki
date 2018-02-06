@@ -9,8 +9,9 @@
 
 * mentioned by Hans Johansen
 * high-order finite volume compressible Euler/N--S in 2D/3D [38,33,28,12]
-* "compact stencils are very complicated for unstructured meshes"
+* **"compact stencils are very complicated for unstructured meshes"**
 * high-order unstructured FV has been done with mesh-free moving least squares [37,44]
+* uses k-exact polynomials from Barth/Frederickson
 
 ### Arbitrary polyhedral meshes
 
@@ -94,8 +95,8 @@ Quadratic Reconstruction*
 * Lax-Wendroff with Cauchy-Kowalevski procedure, calculates error-compensating velocity field, only needs single time stage
 * only requires two passes (initial and correction), no iterative corrections
 * RHS forcings can be roughly and make high-order convergence unattainable
-* even if high-order convergence is unattainable, high-order schemes can still reduce dispersion and diffusion errors
-* high-order can be more cost effective than finer mesh spacing
+* **even if high-order convergence is unattainable, high-order schemes can still reduce dispersion and diffusion errors**
+* **high-order can be more cost effective than finer mesh spacing**
 
 **[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)**, **[Tsoutsanis and Drikakis 2016b](https://doi.org/10.1166/jcsmd.2016.1104)** (see above)
 
