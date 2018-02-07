@@ -9,7 +9,6 @@ What are the disadvantages of high-order?
  - spurious oscillations? (e.g. think: cubic polynomials can be more oscillatory than linear or quadratic)
 
 ## Review (classes of) high-order schemes already tried in atmospheric models
-  - what was the motivation for their particular formulation?
   - are they designed for particular types of mesh?
   - how do they behave in the presence of mesh distortions?
   - what are their computational characteristics?
