@@ -19,6 +19,10 @@
 * mesh discontinuity (such as in AMR) loses one order of convergence -- is this necessarily always true?
 
 **[Li et al. 2015](https://doi.org/10.1002/qj.2504)** *A high-order multi-moment constrained finite-volume global shallow-water model on the Yin-Yang grid*
+**[Li et al. 2013](https://doi.org/10.1007/s00376-013-2217-x)** *An accurate multimoment constrained finite volume transport model on Yin-Yang grids*
+
+* multi-moment constrained finite volume (MCV) method
+* extra, equispaced DoFs per cell
 
 **[Katta et al. 2015a](https://doi.org/10.1016/j.amc.2015.04.053)** *High-order finite volume shallow water model on the cubed-sphere: 1D reconstruction scheme*
 
