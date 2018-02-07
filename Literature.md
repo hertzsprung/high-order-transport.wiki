@@ -55,6 +55,7 @@
 * 3rd-order and 4th-order FV schemes on hexagonal icosahedra, but convergence wasn't verified afaict
 * non-compact stencils, exact solution (not least-squares)
 * requires Gauss points and quadratures, don't entirely understand the formulation yet
+* 2D spherical shell formulation, not sure how it generalises to 3D
 
 **[Lashley 2002](http://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.394176)** *Automatic generation of accurate advection schemes on unstructured grids and their application to meteorological problems*
 
