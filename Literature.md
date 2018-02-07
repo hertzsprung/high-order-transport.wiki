@@ -52,7 +52,7 @@
 
 **[Sjögreen 2012](https://doi.org/10.1007/s10915-011-9527-x)** *High order finite difference and finite volume methods for advection on the sphere*
 
-* 3rd-order and 4th-order FV schemes on hexagonal icosahedra, but convergence wasn't verified afaict
+* 3rd-order and 4th-order k-exact FV schemes on hexagonal icosahedra, but convergence wasn't verified afaict
 * non-compact stencils, exact solution (not least-squares)
 * requires Gauss points and quadratures, don't entirely understand the formulation yet
 
