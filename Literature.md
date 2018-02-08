@@ -14,6 +14,7 @@
 **[Tsoutsanis and Drikakis 2016a](https://www.eccomas2016.org/proceedings/pdf/8406.pdf)**, **[Tsoutsanis and Drikakis 2016b](https://doi.org/10.1166/jcsmd.2016.1104)** (see below)
 
 **[McCorquodale et al. 2015](https://doi.org/10.2140/camcos.2015.10.121)** *An adaptive multiblock high-order finite-volume method for solving the shallow-water equations on the sphere*
+**[McCorquodale and Colella 2011](https://doi.org/10.2140/camcos.2011.6.1)** *A high-order finite-volume method for conservation laws on locally refined grids*
 
 * **fourth-order avoids second-order artifacts at cubed-sphere panel boundaries**
 * mesh discontinuity (such as in AMR) loses one order of convergence -- is this necessarily always true?
