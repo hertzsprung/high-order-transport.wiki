@@ -16,6 +16,7 @@
 **[McCorquodale et al. 2015](https://doi.org/10.2140/camcos.2015.10.121)** *An adaptive multiblock high-order finite-volume method for solving the shallow-water equations on the sphere*
 <br />
 **[McCorquodale and Colella 2011](https://doi.org/10.2140/camcos.2011.6.1)** *A high-order finite-volume method for conservation laws on locally refined grids*
+<br />
 **[Colella et al. 2011](https://doi.org/10.1016/j.jcp.2010.12.044)** *High-order, finite-volume methods in mapped coordinates*
 
 * **fourth-order avoids second-order artifacts at cubed-sphere panel boundaries**
